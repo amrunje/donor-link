@@ -1,2 +1,1 @@
-KstJ
-Great interacting with you.
+VUE-DJANGO
