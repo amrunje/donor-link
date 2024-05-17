@@ -1,2 +1,1 @@
-VUE-DJANGO
-:cupid:
+8LdArZpQc
