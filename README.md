@@ -1,1 +1,1 @@
-Have a nice day!
+Looking forward to working with you.
