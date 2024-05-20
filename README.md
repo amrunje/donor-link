@@ -1,2 +1,1 @@
-XzMHeS5w
-openshift-cli
+It’s lovely to meet you!
