@@ -1,1 +1,0 @@
-aws-study-simple-app
