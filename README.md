@@ -1,2 +1,1 @@
-Great seeing you.
-:disappointed:
+Thank you for your visit!
