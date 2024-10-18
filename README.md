@@ -1,2 +1,1 @@
-QFI
-Senpai-Predicate
+gatsby-redux-firebase-starter
