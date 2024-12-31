@@ -1,1 +1,0 @@
-Yalantis_test_task
