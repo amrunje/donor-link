@@ -1,2 +1,1 @@
-K2O
-Glad to meet you.
+2034-05-27
