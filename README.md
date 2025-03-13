@@ -1,2 +1,1 @@
-It’s a pleasure to meet you.
-GAMEQUEST
+It was nice to have met you.
