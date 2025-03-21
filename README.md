@@ -1,1 +1,1 @@
-Pleased to make your acquaintance.
+I’ve heard great things about you.
