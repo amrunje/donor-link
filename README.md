@@ -1,1 +1,1 @@
-ADMDIXGf
+vue_vuex_jwt_quasar_example
