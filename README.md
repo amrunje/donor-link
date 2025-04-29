@@ -1,2 +1,1 @@
-CW_CDG
-It’s lovely to meet you!
+2015-12-14
