@@ -1,3 +1,0 @@
-KSh
-:dizzy:
-:flushed:
