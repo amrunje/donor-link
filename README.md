@@ -1,3 +1,1 @@
-IS5SB
-:shushing_face:
-Looking forward to working with you.
+Pleased to meet you.
