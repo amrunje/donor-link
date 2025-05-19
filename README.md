@@ -1,1 +1,1 @@
-VhkUOOsw
+device_xiaomi_JASMINE_SPROUT
