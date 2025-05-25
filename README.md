@@ -1,2 +1,1 @@
-2Dull
-:sunglasses:
+0pszumz
