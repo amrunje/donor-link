@@ -1,2 +1,1 @@
-qYxtyM0P
-Self-Confidence-Quotes
+Thank you for interacting with me.
