@@ -1,2 +1,1 @@
-FeSTCcEZ6yl
-:green_heart:
+use-ruby-action-info
