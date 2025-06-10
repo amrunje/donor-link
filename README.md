@@ -1,2 +1,1 @@
-It is fun chatting with you!
-medicine_sale
+Good to meet you.
