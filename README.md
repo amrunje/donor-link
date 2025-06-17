@@ -1,3 +1,0 @@
-next.js
-:poop:
-:sunglasses:
