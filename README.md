@@ -1,1 +1,1 @@
-It’s very nice meeting you.
+MY_GIFT_BOT
