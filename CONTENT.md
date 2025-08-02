@@ -1,3 +1,1 @@
-GTr
-:bomb:
-Pleased to meet you.
+vEEu7c
