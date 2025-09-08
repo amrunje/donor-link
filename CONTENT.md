@@ -1,1 +1,1 @@
-2027-06-11
+framer-svg-component-generator6
